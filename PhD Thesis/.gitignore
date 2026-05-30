@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian ワークスペースキャッシュ(vault/ 内に混入する場合)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# エディタ
+.vscode/
+*.swp
+*~
